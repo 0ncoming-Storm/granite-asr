@@ -1,0 +1,6 @@
+.venv/
+audio_in/
+transcripts/
+.tmp/
+__pycache__/
+*.log
